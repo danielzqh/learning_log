@@ -1,5 +1,0 @@
-# each services will be deployed to a container on Platform.sh project
-
-db:
-	type: postgresql:12
-	disk: 1024
